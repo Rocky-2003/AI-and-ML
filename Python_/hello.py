@@ -1,3 +1,5 @@
 name = input("what is your name?")
-print("hello ", end="\n")
-print(name)
+
+name = name.strip()
+name = name.capitalize()
+print(f"hello, {name}!")
