@@ -1,5 +1,7 @@
-name = input("what is your name?")
+name = input("what is your name?").strip().title()          
 
-name = name.strip()
-name = name.capitalize()
+# name = name.strip()
+# name = name.capitalize()
+first, last = name.split("")
+# name = name.title()
 print(f"hello, {name}!")
