@@ -1,3 +1,4 @@
+'''
 x = input("What is x?")
 y = input("What is y?")
 
@@ -8,6 +9,15 @@ print(z)
 x = int(input("What is x?"))
 y = int(input("What is y?"))
 print(x+y)
+# this the above one is good to go and is more readable 
 
 # Pro Level
 print(int(input("What is X?"))+ int(input("What is Y?")))
+'''
+
+
+x = float(input("What is x?"))
+y = float(input("what is y?"))
+
+z = round(x+y)
+print(f"{z:,}")
