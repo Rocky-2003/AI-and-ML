@@ -19,3 +19,14 @@ elif x<y:
     print("x is smaller than y")
 elif x==y:
     print("x is equal to y")
+
+
+
+
+#here we changed the last statement because if some value x is not bigger and small than y then it's equal to y
+if x > y:
+    print("x is greater tha y")
+elif x<y:
+    print("x is smaller than y")
+else:
+    print("x is equal to y")
