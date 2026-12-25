@@ -14,10 +14,22 @@ print(x+y)
 # Pro Level
 print(int(input("What is X?"))+ int(input("What is Y?")))
 '''
-
+'''
 
 x = float(input("What is x?"))
 y = float(input("what is y?"))
 
 z = round(x+y)
 print(f"{z:,}")
+'''
+
+def main():
+    x = int(input("what is x?"))
+    print("x square is", square(x))
+
+
+def square(n):
+    return n*n
+
+
+main()
