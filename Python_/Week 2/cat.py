@@ -1,4 +1,2 @@
-i = 5
-while i != 0:
-  print("Meow")
-  i = i-1
+for i in range(100000):
+  print("Rocky Mor❌")
